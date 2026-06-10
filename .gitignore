@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+
+# 利用者が作る生成物は配布しない（フォルダの README とサンプルだけ残す）
+company/outputs/*
+!company/outputs/README.md
+company/materials/*
+!company/materials/README.md
+!company/materials/*.example.txt
